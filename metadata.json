@@ -1,0 +1,8 @@
+{
+  "name": "SOPHIA ELETRÔNICOS",
+  "description": "Loja especializada em eletrônicos de alta performance com catálogo por categorias, carrinho de compras e checkout integrado via PIX e cartão de crédito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
